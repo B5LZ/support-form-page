@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+
+<head>
+    <!-- using UTF-8 character set-->
+    <meta charset="UTF-8"> 
+
+    <!--setting viewport to look good on all devices: -->
+    <meta name="viewport" content="width=device-width, intitial-scale=1.0"> 
+    
+    <!--name displayed on tab on browser-->
+    <title> Support Form </title>
+</head>
+
+
+
+
+<style>
+    .info{
+        margin-bottom: 15px; 
+        height: 30px;
+        width: 220px;
+        
+        margin-right: 10px;
+
+        border-width: 1.5px;
+        border-style:solid;
+        border-color: rgb(154, 154, 154);
+        border-radius: 5px;
+        text-indent: 4px;
+
+
+    }
+    .info:hover{
+        cursor: pointer;
+    }
+
+
+    .title{
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        text-align: center;
+        
+    }
+
+    .moreInfo{
+        width: 20px;
+        height: 20px;
+        border-radius: 50px;
+        border-style: solid;
+        border-width: 1px;
+        border-color: rgb(156, 156, 156);
+        background-color: rgb(223, 223, 223);
+  
+
+    }
+
+    .moreInfo:hover{
+        background-color: rgb(194, 194, 194);
+        transition: .15s
+
+    }
+
+
+
+
+</style>
+
+
+
+
+<!-- Form asking for user's info + message-->
+<body>
+    <div>
+        <h1 class="title"> Support Form </h1>
+        <form action="https://formspree.io/f/{form_id}" method="POST">
+
+            <p>Name*</p>
+            <input class="info" type="text" name="First Name" placeholder="First Name" required>
+            
+            <input class="info" type="text" name="Last Name" placeholder="Last Name" required>
+            <p>Email* </p>
+            <input class="info" type="email" name="Email" placeholder="johndoe@exmaple.com" required>
+            <button class="moreInfo">?</button>
+            <p>Phone </p>
+            <input class="info" type="tel" name="Email" placeholder="(123) 555-0123">
+            
+            <p>Message: </p>
+            <textarea name="Message" placeholder="Message" required> </textarea>
+            <button type="submit"> Submit </button>
+        </form>
+    </div>
+</body>
+</html>
+
